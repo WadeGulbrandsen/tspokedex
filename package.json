@@ -1,0 +1,29 @@
+{
+  "name": "tspokedex",
+  "version": "1.0.0",
+  "description": "Repo for boot.dev [Build a Pokedex in TypeScript](https://www.boot.dev/courses/build-pokedex-cli-typescript) course",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "npx tsc",
+    "start": "node dist/main.js",
+    "dev": "npx tsc && node dist/main.js",
+    "test": "vitest --run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WadeGulbrandsen/tspokedex.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/WadeGulbrandsen/tspokedex/issues"
+  },
+  "homepage": "https://github.com/WadeGulbrandsen/tspokedex#readme",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}
