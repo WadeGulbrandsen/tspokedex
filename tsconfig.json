@@ -11,7 +11,8 @@
     "skipLibCheck": true
   },
   "include": [
-    "./src/**/*.ts"
+    "./src/**/*.ts",
+    "src/pokecache.test.ts.bak"
   ],
   "exclude": [
     "node_modules"
